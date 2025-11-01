@@ -1,0 +1,15 @@
+.app {
+  position: relative;
+  min-height: 100vh;
+}
+
+.progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color), var(--accent-color));
+  transform-origin: 0%;
+  z-index: 1000;
+}
