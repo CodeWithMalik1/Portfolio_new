@@ -26,14 +26,24 @@ const projects = [
   },
   {
     id: 3,
+    title: 'Customer Behavior Analysis',
+    date: '11/2025',
+    description: 'Analyzed 3,900 purchase records with 18 features to uncover customer shopping patterns and revenue drivers. Performed data cleaning and preprocessing in Python, including missing value imputation, column standardization, and creation of engineered features. Built an interactive Power BI dashboard summarizing insights through dynamic charts, slicers, and category-wise comparisons.',
+    technologies: ['Python', 'SQL', 'Power BI', 'Data Preprocessing'],
+    image: '📊',
+    github: 'https://github.com/CodeWithMalik1/Customer_behavior_Analysis',
+    demo: 'https://app.powerbi.com/view?r=eyJrIjoiOTZiYzE3NjktMmQxMC00ZTI1LWJmYTYtMjliNWMxODQ4ZWQwIiwidCI6ImNjMzA2NzcyLWJmMmUtNDA3YS1hOTkwLTVjMWExZWZlZjk4YyJ9'
+  },
+  {
+    id: 4,
     title: 'WeatherApp',
     date: '9/2025',
-    description: 'Developed a responsive weather forecasting web app that displays real-time weather data using an external API. Implemented modular React components for a clean and maintainable architecture. Enhanced user experience with dynamic UI updates, responsive design, and optimized performance using Vite.',
+    description: 'Developed a responsive weather forecasting web app that displays real-time weather data using an external API. Implemented modular React components for maintainability. Enhanced user experience with dynamic UI updates, responsive design, and optimized performance using Vite.',
     technologies: ['HTML', 'CSS', 'JavaScript', 'React.js', 'Vite', 'API Integration'],
     image: '🌤️',
     github: 'https://github.com/CodeWithMalik1',
     demo: 'https://rad-marzipan-4dcaea.netlify.app/'
-  },
+  }
 ]
 
 function Projects() {
@@ -51,7 +61,7 @@ function Projects() {
         >
           Featured Projects
         </motion.h2>
-        
+
         <div className="projects-grid">
           {projects.map((project, index) => (
             <motion.div
@@ -92,7 +102,7 @@ function Projects() {
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
                     </svg>
-                    View Live Demo
+                    View Live Dashboard
                   </motion.a>
                 )}
                 <motion.a 

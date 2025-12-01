@@ -42,7 +42,7 @@ function Hero() {
   const handleResumeDownload = async () => {
     try {
       // Try to fetch the resume file
-      const response = await fetch('/resume.pdf')
+      const response = await fetch('/Resume1.pdf')
       
       if (!response.ok) {
         throw new Error('Resume file not found')
@@ -112,7 +112,7 @@ function Hero() {
         animate="visible"
       >
         <motion.div variants={itemVariants} className="hero-greeting">
-          Hi, my name is
+          Hi, Iam 
         </motion.div>
         
         <motion.h1 variants={itemVariants} className="hero-name">
@@ -120,13 +120,11 @@ function Hero() {
         </motion.h1>
         
         <motion.h2 variants={itemVariants} className="hero-title">
-          Software Engineer | Web Developer | AI/ML Enthusiast
+          Data Scientist | Data Analyst
         </motion.h2>
         
         <motion.p variants={itemVariants} className="hero-description">
-          Innovative Computer Engineering undergraduate skilled in Python, Java, JavaScript, and React.js, 
-          with hands-on experience in AI/ML model development, data preprocessing, and web application design. 
-          Passionate about creating impactful, AI-driven solutions.
+          Innovative Computer Engineering undergraduate with strong technical expertise in Python, Java, SQL, and Power BI. Experienced in developing machine learning models, performing data preprocessing, and applying data science methodologies to solve real-world problems. Skilled in transforming raw datasets into meaningful, actionable business insights. Adept at analytical thinking, problem-solving, and delivering data-driven solutions that support strategic decision-making.
         </motion.p>
         
         <motion.div

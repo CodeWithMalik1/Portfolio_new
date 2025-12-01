@@ -5,8 +5,8 @@ import './Skills.css'
 
 const skills = [
   { name: 'Python', level: 90, color: '#3776ab' },
-  { name: 'JavaScript', level: 90, color: '#f7df1e' },
-  { name: 'React.js', level: 85, color: '#61dafb' },
+  { name: 'Java', level: 90, color: '#f7df1e' },
+  { name: 'Power BI', level: 85, color: '#61dafb' },
   { name: 'Machine Learning', level: 85, color: '#ff6f00' },
   { name: 'Java', level: 80, color: '#ed8b00' },
   { name: 'SQL', level: 80, color: '#336791' },
@@ -64,7 +64,7 @@ function Skills() {
         >
           <h3>Tools & Technologies:</h3>
           <div className="tags">
-            {['Scikit-learn', 'Pandas', 'NumPy', 'Matplotlib', 'Data Preprocessing', 'API Integration', 'Data Structures', 'Algorithms', 'OOP', 'Scalable ML Pipelines', 'Vite'].map((tag, index) => (
+            {['Scikit-learn', 'Pandas', 'NumPy', 'Matplotlib', 'Data Preprocessing', 'PowerBI Dashboards', 'Data Structures', 'Algorithms', 'OOP', 'Scalable ML Pipeline'].map((tag, index) => (
               <motion.span
                 key={tag}
                 className="tag"

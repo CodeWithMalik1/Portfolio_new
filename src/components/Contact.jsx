@@ -68,7 +68,7 @@ function Contact() {
   const handleResumeDownload = async () => {
     try {
       // Try to fetch the resume file
-      const response = await fetch('/resume.pdf')
+      const response = await fetch('/Resume1.pdf')
       
       if (!response.ok) {
         throw new Error('Resume file not found')
