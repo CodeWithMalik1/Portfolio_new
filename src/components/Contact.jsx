@@ -306,7 +306,7 @@ function Contact() {
         animate={isInView ? { opacity: 1 } : { opacity: 0 }}
         transition={{ duration: 0.6, delay: 0.8 }}
       >
-        <p>&copy; {new Date().getFullYear()} Portfolio. Built with React & Framer Motion</p>
+        <p>&copy; {new Date().getFullYear()} Malik Mohammed. Built with React & Framer Motion</p>
       </motion.footer>
     </section>
   )

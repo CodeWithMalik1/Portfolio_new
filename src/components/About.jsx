@@ -27,13 +27,13 @@ function About() {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <p>
-              Detail-driven Data Scientist and Data Analyst with strong expertise in Python, SQL, Power BI, and machine learning.
+              Detail-driven Data Scientist and Data Analyst with hands-on experience in Python, SQL, Power BI, and machine learning.
             </p>
             <p>
-              Skilled in transforming raw datasets into meaningful insights through ML, analytics, and BI dashboards.
+              I have delivered projects spanning EV market dashboards, food delivery ETA prediction, gaming vs. academic performance analysis, customer behavior BI, and automated ML pipelines.
             </p>
             <p>
-              Passionate about building scalable ML pipelines, clean data workflows, and impactful visualizations.
+              Passionate about turning complex datasets into clear insights through scalable analytics workflows, predictive modeling, and interactive visual storytelling.
             </p>
           </motion.div>
           

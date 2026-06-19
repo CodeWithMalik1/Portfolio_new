@@ -112,7 +112,7 @@ function Hero() {
         animate="visible"
       >
         <motion.div variants={itemVariants} className="hero-greeting">
-          Hi, Iam 
+          Hi, I am
         </motion.div>
         
         <motion.h1 variants={itemVariants} className="hero-name">
@@ -124,7 +124,7 @@ function Hero() {
         </motion.h2>
         
         <motion.p variants={itemVariants} className="hero-description">
-          Innovative Computer Engineering undergraduate with strong technical expertise in Python, Java, SQL, and Power BI. Experienced in developing machine learning models, performing data preprocessing, and applying data science methodologies to solve real-world problems. Skilled in transforming raw datasets into meaningful, actionable business insights. Adept at analytical thinking, problem-solving, and delivering data-driven solutions that support strategic decision-making.
+          Data Scientist and Data Analyst specializing in Python, SQL, Power BI, and machine learning. I build end-to-end analytics solutions—from EDA and predictive models to interactive dashboards and deployable ML apps—across domains like EV market intelligence, food delivery optimization, customer behavior, and academic performance research.
         </motion.p>
         
         <motion.div

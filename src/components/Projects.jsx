@@ -6,43 +6,80 @@ import './Projects.css'
 const projects = [
   {
     id: 1,
-    title: 'Automated Housing Price Prediction Pipeline',
-    date: '10/2025',
-    description: 'Built an automated ML pipeline for housing price prediction using Scikit-learn and Joblib. Integrated preprocessing, feature scaling, encoding, and Random Forest model training. Automated prediction generation with saved model and pipeline for future inference.',
-    technologies: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'Matplotlib', 'Machine Learning'],
-    image: '🏠',
-    github: 'https://github.com/CodeWithMalik1/ML-PROJECTS/tree/main/California_House_Prediction',
-    demo: '#'
+    title: 'EV Market Analysis Dashboard',
+    date: '01/2026',
+    description: 'End-to-end electric vehicle market analysis using SQL, Python, and Power BI. Built KPI cards, market share views, and a dynamic vehicle explorer to compare brands, battery performance, driving range, sales trends, and customer ratings across the EV landscape.',
+    technologies: ['SQL', 'Power BI', 'Python', 'DAX', 'Data Analytics'],
+    image: '⚡',
+    github: 'https://github.com/CodeWithMalik1/Ev_Market_Analysis',
+    demo: null,
+    demoLabel: 'View Live Dashboard'
   },
   {
     id: 2,
-    title: 'Iris Flower Classification using Random Forest',
-    date: '10/2025',
-    description: 'Developed an Iris flower classification model using Random Forest and Scikit-learn. Processed and analyzed data using Pandas and NumPy. Evaluated model performance with accuracy metrics and validated predictions on test data.',
+    title: 'SmartETA – Food Delivery Time Prediction',
+    date: '01/2026',
+    description: 'AI-powered food delivery ETA prediction system using regression models trained on order, weather, distance, and preparation-time features. Includes model training in Jupyter, a saved ML pipeline, and a deployable Python app for real-time delivery time estimates.',
     technologies: ['Python', 'Scikit-learn', 'Pandas', 'NumPy', 'Machine Learning'],
-    image: '🌸',
-    github: 'https://github.com/CodeWithMalik1/ML-PROJECTS/tree/main/IRIS%20PROJECT',
-    demo: '#'
+    image: '🍔',
+    github: 'https://github.com/CodeWithMalik1/SmartETA-Food-Delivery-Time-Prediction-System',
+    demo: null,
+    demoLabel: 'View Live Demo'
   },
   {
     id: 3,
+    title: 'Gaming & Academic Performance Analysis',
+    date: '12/2025',
+    description: 'Exploratory data analysis of 8,000 student records to study how gaming hours, addiction scores, sleep, attendance, and device usage affect academic performance and stress levels. Delivered correlation analysis, visual insights, and behavioral patterns using Python data science libraries.',
+    technologies: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'EDA'],
+    image: '🎮',
+    github: 'https://github.com/CodeWithMalik1/Gaming-Academic-Performance',
+    demo: null,
+    demoLabel: 'View Analysis'
+  },
+  {
+    id: 4,
     title: 'Customer Behavior Analysis',
     date: '11/2025',
     description: 'Analyzed 3,900 purchase records with 18 features to uncover customer shopping patterns and revenue drivers. Performed data cleaning and preprocessing in Python, including missing value imputation, column standardization, and creation of engineered features. Built an interactive Power BI dashboard summarizing insights through dynamic charts, slicers, and category-wise comparisons.',
     technologies: ['Python', 'SQL', 'Power BI', 'Data Preprocessing'],
     image: '📊',
     github: 'https://github.com/CodeWithMalik1/Customer_behavior_Analysis',
-    demo: 'https://app.powerbi.com/view?r=eyJrIjoiOTZiYzE3NjktMmQxMC00ZTI1LWJmYTYtMjliNWMxODQ4ZWQwIiwidCI6ImNjMzA2NzcyLWJmMmUtNDA3YS1hOTkwLTVjMWExZWZlZjk4YyJ9'
+    demo: 'https://app.powerbi.com/view?r=eyJrIjoiOTZiYzE3NjktMmQxMC00ZTI1LWJmYTYtMjliNWMxODQ4ZWQwIiwidCI6ImNjMzA2NzcyLWJmMmUtNDA3YS1hOTkwLTVjMWExZWZlZjk4YyJ9',
+    demoLabel: 'View Live Dashboard'
   },
   {
-    id: 4,
+    id: 5,
+    title: 'Automated Housing Price Prediction Pipeline',
+    date: '10/2025',
+    description: 'Built an automated ML pipeline for housing price prediction using Scikit-learn and Joblib. Integrated preprocessing, feature scaling, encoding, and Random Forest model training. Automated prediction generation with saved model and pipeline for future inference.',
+    technologies: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'Matplotlib', 'Machine Learning'],
+    image: '🏠',
+    github: 'https://github.com/CodeWithMalik1/ML-PROJECTS/tree/main/California_House_Prediction',
+    demo: null,
+    demoLabel: 'View Live Demo'
+  },
+  {
+    id: 6,
+    title: 'Iris Flower Classification using Random Forest',
+    date: '10/2025',
+    description: 'Developed an Iris flower classification model using Random Forest and Scikit-learn. Processed and analyzed data using Pandas and NumPy. Evaluated model performance with accuracy metrics and validated predictions on test data.',
+    technologies: ['Python', 'Scikit-learn', 'Pandas', 'NumPy', 'Machine Learning'],
+    image: '🌸',
+    github: 'https://github.com/CodeWithMalik1/ML-PROJECTS/tree/main/IRIS%20PROJECT',
+    demo: null,
+    demoLabel: 'View Live Demo'
+  },
+  {
+    id: 7,
     title: 'WeatherApp',
     date: '9/2025',
     description: 'Developed a responsive weather forecasting web app that displays real-time weather data using an external API. Implemented modular React components for maintainability. Enhanced user experience with dynamic UI updates, responsive design, and optimized performance using Vite.',
     technologies: ['HTML', 'CSS', 'JavaScript', 'React.js', 'Vite', 'API Integration'],
     image: '🌤️',
     github: 'https://github.com/CodeWithMalik1',
-    demo: 'https://rad-marzipan-4dcaea.netlify.app/'
+    demo: 'https://rad-marzipan-4dcaea.netlify.app/',
+    demoLabel: 'View Live Demo'
   }
 ]
 
@@ -90,7 +127,7 @@ function Projects() {
                 ))}
               </div>
               <div className="project-links">
-                {project.demo && project.demo !== '#' && (
+                {project.demo && (
                   <motion.a 
                     href={project.demo}
                     target="_blank"
@@ -102,7 +139,7 @@ function Projects() {
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
                     </svg>
-                    View Live Dashboard
+                    {project.demoLabel || 'View Live Demo'}
                   </motion.a>
                 )}
                 <motion.a 

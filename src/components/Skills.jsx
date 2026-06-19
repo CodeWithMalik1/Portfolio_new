@@ -5,12 +5,12 @@ import './Skills.css'
 
 const skills = [
   { name: 'Python', level: 90, color: '#3776ab' },
-  { name: 'Java', level: 90, color: '#f7df1e' },
-  { name: 'Power BI', level: 85, color: '#61dafb' },
+  { name: 'SQL', level: 85, color: '#336791' },
+  { name: 'Power BI', level: 85, color: '#f2c811' },
   { name: 'Machine Learning', level: 85, color: '#ff6f00' },
+  { name: 'Data Analysis', level: 88, color: '#6366f1' },
   { name: 'Java', level: 80, color: '#ed8b00' },
-  { name: 'SQL', level: 80, color: '#336791' },
-  { name: 'HTML/CSS', level: 85, color: '#1572b6' },
+  { name: 'React.js', level: 75, color: '#61dafb' },
   { name: 'Git/GitHub', level: 85, color: '#24292e' },
 ]
 
@@ -64,7 +64,7 @@ function Skills() {
         >
           <h3>Tools & Technologies:</h3>
           <div className="tags">
-            {['Scikit-learn', 'Pandas', 'NumPy', 'Matplotlib', 'Data Preprocessing', 'PowerBI Dashboards', 'Data Structures', 'Algorithms', 'OOP', 'Scalable ML Pipeline'].map((tag, index) => (
+            {['Scikit-learn', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'DAX', 'Power Query', 'EDA', 'Jupyter Notebook', 'Streamlit', 'Data Preprocessing', 'Power BI Dashboards'].map((tag, index) => (
               <motion.span
                 key={tag}
                 className="tag"
